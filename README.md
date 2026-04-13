@@ -1,0 +1,2 @@
+# KAZILINK.COM3
+CAMPANY webspage
